@@ -5,7 +5,7 @@
 
 Hi, I'm Brendan, a Computer Science undergraduate and NUS Merit Scholar. I build AI products and developer tools for problems I've run into myself, and I like shipping them to real users.
 
-📫 [limkaihuibrendan@u.nus.edu](mailto:limkaihuibrendan@u.nus.edu) · [LinkedIn](https://www.linkedin.com/in/brendanlimkh/)
+🌐 [brendanlim.work](https://brendanlim.work) · 📫 [limkaihuibrendan@u.nus.edu](mailto:limkaihuibrendan@u.nus.edu) · [LinkedIn](https://www.linkedin.com/in/brendanlimkh/)
 
 ### What I'm working on
 
